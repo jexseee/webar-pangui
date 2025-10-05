@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pangui AR - Prototipo</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1>Pangui · Simulador XR (Prototipo)</h1>
+      <p id="locationLabel">Cargando... uwu</p>
+    </header>
+
+    <section class="camera-wrap">
+      <video id="video" autoplay playsinline></video>
+      <!-- Overlay container -->
+      <div id="overlay">
+        <img id="panguiImg" alt="Pangui" />
+        <div id="bubble" class="bubble">Instrucción aparecerá aquí</div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <button id="toggleCam">Pausar cámara</button>
+      <button id="downloadLog">Descargar datos (JSON)</button>
+      <p class="hint">Si no hay conexión, la app debe funcionar gracias al cache (service worker) xD</p>
+    </section>
+
+    <footer>
+      <small>Prototipo baja-def • Para demo: escanea el QR con ?loc=SalaA</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
